@@ -15,3 +15,16 @@ node_modules
 out/
 *.tsbuildinfo
 .DS_Store
+# Local and generated files
+node_modules/
+.expo/
+.next/
+dist/
+out/
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+*.jks
+*.keystore
