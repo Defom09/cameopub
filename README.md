@@ -4,6 +4,13 @@ A responsive agency landing page built with Next.js, React, TypeScript, and
 Tailwind CSS. Sections include services, process, portfolio, pricing, testimonials,
 and a quote request dialog. GSAP, Framer Motion, and Lenis provide animation.
 
+[Live frontend preview](https://defom09.github.io/cameopub/)
+
+![Actual screenshot of the deployed Cameo Pub frontend](docs/images/site.png)
+
+This capture shows the running frontend. The marketing figures and client names
+shown in the design are not verified achievements of the repository owner.
+
 ## Run locally
 
 ```sh
